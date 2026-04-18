@@ -1,7 +1,8 @@
 import ReactGA from 'react-ga4'
 
 // Replace with your actual Google Analytics Measurement ID
-const GA_MEASUREMENT_ID = 'G-XXXXXXXXXX'
+const GA_MEASUREMENT_ID = import.meta.env.VITE_GA_MEASUREMENT_ID;
+
 
 export const initGA = () => {
   ReactGA.initialize(GA_MEASUREMENT_ID, {
